@@ -1,45 +1,35 @@
-## Jorge Valderrabano — Portfolio
+# Jorge Valderrabano — Portfolio and CV
 
-Personal portfolio website showcasing web development and design projects. Built with vanilla HTML, CSS, and JavaScript.
+[jorge.virtualder.mx](https://jorge.virtualder.mx/) is a bilingual portfolio and CV covering web development, digital operations, and content creation.
 
 ## Features
 
-- **Bilingual** — Spanish/English toggle with full translation support
-- **Project showcase** — 61+ projects organized into 9 filterable categories (Health, Reservations, Education, E-Commerce, Artists, Professional Services, Real Estate, Tourism)
-- **Filter counts** — Each filter button displays the number of projects in its category
-- **Scroll animations** — Intersection Observer-based reveal animations
-- **Draggable cards** — About section text cards with drag and resize
-- **Certificate lightbox** — Click to view certification images
-- **Responsive design** — Dark theme with violet accents, mobile-friendly navigation
-- **GitHub projects** — Auto-rendered from a curated list
+- Spanish and English versions with separate CV links on Google Drive. The browser remembers the selected language.
+- Professional profile, availability, skills, 10 education and certification entries, 6 work experience entries, and contact links.
+- 18 current projects and 61 additional projects with independent category filters and automatic counts, plus 5 curated GitHub projects.
+- Responsive navigation, an animated ASCII canvas, scroll animations, draggable and resizable cards, and a certificate viewer.
+- A local analytics view at `#analytics`. It reads events stored in the current browser's localStorage and does not aggregate traffic across visitors.
 
-## Tech Stack
+## Local preview
 
-- HTML5
-- CSS3 (custom properties, flexbox, grid, animations)
-- Vanilla JavaScript (no frameworks)
-- Font Awesome 6.5.1
-- Google Fonts (Inter, Space Grotesk)
+Open `index.html` in a browser. The site uses HTML, CSS, and vanilla JavaScript with no build step or package installation. Fonts and icons load from Google Fonts and Font Awesome over the internet.
 
-## Structure
+## Updating the site
 
-```
-index.html          — Main HTML
-styles.css          — All styles (design tokens, layout, animations)
-script.js           — Translations, project data, rendering, interactivity
-img/                — Project screenshots (p1.png - p61.png)
-media/              — Education logos, work logos, certifications
-favicon.png         — Site favicon
-```
+| File or folder | What to edit |
+| --- | --- |
+| `index.html` | Section markup, default Spanish text, language-specific CV links, and filter buttons |
+| `script.js` | Spanish and English translations, project lists, rendering, filters, and interactions |
+| `styles.css` | Colors, typography, layouts, animations, and responsive rules |
+| `img/` | Project screenshots in PNG and WebP |
+| `media/` | Education and employer logos and certificate images |
+| `Foto.png`, `favicon.png` | Profile photo and site icon |
+| `CNAME` | Custom domain for GitHub Pages |
 
-## Local Development
+For text marked with `data-i18n`, update the default Spanish copy in `index.html` and the matching keys under `translations.es` and `translations.en` in `script.js`.
 
-Open `index.html` in any browser. No build step required.
-
-## Live Site
-
-[https://jorgevalderrabano.github.io/Portafolio-Personal/](https://jorgevalderrabano.github.io/Portafolio-Personal/)
+To add a project, follow an existing entry in `currentProjects`, `projects`, or `githubProjects`. For a new category, add the matching filter button and translations. Check both languages, project links, filters, and mobile layout before publishing.
 
 ## Deployment
 
-Deployed via GitHub Pages. The `.github/workflows/static.yml` workflow handles automatic deployment on push to the main branch.
+[GitHub Actions](.github/workflows/static.yml) publishes the repository root to GitHub Pages on pushes to `master`. The workflow can also be run manually from the Actions tab.
