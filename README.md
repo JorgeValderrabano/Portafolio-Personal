@@ -6,7 +6,7 @@
 
 - Spanish and English versions with separate CV links on Google Drive. The browser remembers the selected language.
 - Professional profile, availability, skills, 10 education and certification entries, 7 work experience entries, and contact links.
-- 18 current projects and 61 additional projects with independent category filters and automatic counts, plus 5 curated GitHub projects.
+- 27 current projects and 61 additional projects with independent category filters and automatic counts, plus 5 curated GitHub projects.
 - Responsive navigation, an animated ASCII canvas, scroll animations, draggable and resizable cards, and a certificate viewer.
 - A local analytics view at `#analytics`. It reads events stored in the current browser's localStorage and does not aggregate traffic across visitors.
 
