@@ -98,6 +98,10 @@
             exp6_title: 'Fundador y Desarrollador Web',
             exp6_inst: 'Virtualder',
             exp6_desc: 'Fundé Virtualder, una agencia especializada en desarrollo web, SEO y marketing digital. Diseño y desarrollo sitios web enfocados en rendimiento y conversión, integrando soluciones personalizadas para empresas de diversos sectores. Además, asesoro a clientes en estrategia digital, posicionamiento orgánico, automatización de procesos e implementación de tecnologías de inteligencia artificial.',
+            exp7_period: '2026 – 2027',
+            exp7_title: 'Diseñador',
+            exp7_inst: 'Universidad Olmeca',
+            exp7_desc: 'Diseño piezas gráficas, redacto textos y programo publicaciones para las redes sociales de la universidad. Cubro eventos institucionales con fotografía y video, y edito el material para medios digitales. También participo en la planeación y el seguimiento de campañas para atraer a futuros estudiantes.',
 
             proj_title: 'Proyectos',
             proj_current_title: 'Proyectos Actuales',
@@ -218,6 +222,10 @@
             exp6_title: 'Founder and Web Developer',
             exp6_inst: 'Virtualder',
             exp6_desc: 'I founded Virtualder, an agency specializing in web development, SEO, and digital marketing. I design and develop websites focused on performance and conversion, integrating customized solutions for companies in various sectors. I also advise clients on digital strategy, organic positioning, process automation, and the implementation of artificial intelligence technologies.',
+            exp7_period: '2026 – 2027',
+            exp7_title: 'Designer',
+            exp7_inst: 'Universidad Olmeca',
+            exp7_desc: 'I design graphics, write copy, and schedule posts for the university’s social media channels. I photograph and film campus events and edit the material for digital platforms. I also help plan and track campaigns to reach prospective students.',
 
             proj_title: 'Projects',
             proj_current_title: 'Current Projects',
